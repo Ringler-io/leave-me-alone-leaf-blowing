@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leave Me Alone Leaf Blowing</title>
+<meta name="description" content="Leaf blowing service in San Jose, Santa Clara, and Sunnyvale.">
+<style>
+  :root {
+    --ink: #2f2418;
+    --paper: #fbf6ec;
+    --card: #ffffff;
+    --accent: #b25b1f;
+    --accent-soft: #f3e2d0;
+    --muted: #7a6a58;
+    --line: #eadfcc;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.6;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap {
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 1.25rem 1.1rem 3rem;
+  }
+  header.hero {
+    text-align: center;
+    padding: 2.2rem 1rem 1.8rem;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 1.6rem;
+  }
+  .hero .leaf {
+    font-size: 3rem;
+    line-height: 1;
+    display: block;
+    margin-bottom: .4rem;
+  }
+  h1 {
+    font-size: 1.9rem;
+    margin: .2rem 0 .5rem;
+    letter-spacing: .01em;
+  }
+  .hero p.tagline {
+    margin: 0;
+    color: var(--muted);
+    font-style: italic;
+    font-size: 1.05rem;
+  }
+  h2 {
+    font-size: 1.35rem;
+    margin: 0 0 .8rem;
+  }
+  section.card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.3rem 1.2rem;
+    box-shadow: 0 1px 3px rgba(60, 40, 10, .06);
+  }
+  ul.cities {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  ul.cities li {
+    display: flex;
+    align-items: baseline;
+    gap: .7rem;
+    padding: .65rem 0;
+    border-bottom: 1px dashed var(--line);
+    font-size: 1.15rem;
+  }
+  ul.cities li:last-child { border-bottom: none; }
+  ul.cities .dot { color: var(--accent); }
+  footer {
+    margin-top: 2rem;
+    text-align: center;
+    color: var(--muted);
+    font-size: .95rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <span class="leaf" aria-hidden="true">🍂</span>
+      <h1>Leave Me Alone</h1>
+      <p class="tagline">Leaf blowing, done and gone.</p>
+    </header>
+
+    <main>
+      <section class="card" id="service-area">
+        <h2>Service Area</h2>
+        <p>Leave Me Alone serves the heart of the South Bay:</p>
+        <ul class="cities">
+          <li><span class="dot" aria-hidden="true">●</span> San Jose</li>
+          <li><span class="dot" aria-hidden="true">●</span> Santa Clara</li>
+          <li><span class="dot" aria-hidden="true">●</span> Sunnyvale</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>Leave Me Alone Leaf Blowing</p>
+    </footer>
+  </div>
+</body>
+</html>
